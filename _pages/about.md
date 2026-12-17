@@ -23,19 +23,23 @@ My research focuses on efficient machine learning systems, particularly infrastr
 
 # 📖 Educations
 
-* B.S. in Computer Science and Technology, Harbin Institute of Technology. 2022-2026.
-
 * M.S. in Peking University (postgraduate recommendation exemption). 2026-2029.
 
-# 🔥 News
+* B.S. in Computer Science and Technology, Harbin Institute of Technology. 2022-2026.
+
+<!-- # 🔥 News -->
 
 # 📝 Publications
+
+## 2027
+
+- **[ICLR]** **Boyu Xiao\***, Xinyi Liu\*, Yujie Wang, Yuanxiang Shui, Rayying, key, Fangcheng Fu, Xupeng Miao, Tong Yang, Bin CUI. "J-MoE: Attention-Aware Joint Sample--Expert Placement for MoE RL Training."
 
 ## 2026
 
 - **[ACL]** **Boyu Xiao\***, Xiuqi Tian\*, Xuwen Song, Haochun Wang, Guanchun Song, Sendong Zhao, Bing Qin. ["When Correct Beliefs Collapse: Epistemic Resilience of LLMs under Clinical Pressure."](https://arxiv.org/abs/2605.23932)
 
-- **[Incoming]** Zemin Chao\*, **Boyu Xiao\***, Yumeng Fu, Rui Zhu, Hongzhi Wang. "Lower Bounds for Multidimensional Dynamic Time Warping."
+- **[ICPCSEE]** Zemin Chao\*, **Boyu Xiao\***, Yumeng Fu, Rui Zhu, Hongzhi Wang. "Lower Bounds for Multidimensional Dynamic Time Warping."
 
 - **[Arxiv]** Zemin Chao, **Boyu Xiao**, Zitong Li, Zhixin Qi, Xianglong Liu, Hongzhi Wang. ["A New Lower Bounding Paradigm and Tighter Lower Bounds for Elastic Similarity Measures."](https://arxiv.org/abs/2603.14899)
 
