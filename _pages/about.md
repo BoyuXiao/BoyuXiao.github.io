@@ -33,7 +33,7 @@ My research focuses on efficient machine learning systems, particularly infrastr
 
 ## 2027
 
-- **[ICLR]** **Boyu Xiao\***, Xinyi Liu\*, Yujie Wang, Yuanxiang Shui, Rayying, key, Fangcheng Fu, Xupeng Miao, Tong Yang, Bin CUI. "J-MoE: Attention-Aware Joint Sample--Expert Placement for MoE RL Training."
+- **[ICLR]** **Boyu Xiao\***, Xinyi Liu\*, Yujie Wang, Yuanxiang Shui, Ray Ying, Key Zhang, Fangcheng Fu, Xupeng Miao, Tong Yang, Bin Cui. "J-MoE: Attention-Aware Joint Sample--Expert Placement for MoE RL Training."
 
 ## 2026
 
